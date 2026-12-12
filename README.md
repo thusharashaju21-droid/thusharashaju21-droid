@@ -1,95 +1,98 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:10140F,50:35452B,100:788B55&height=200&section=header&text=THUSHARA%20VS&fontSize=55&fontColor=F2EBD8&fontAlignY=40&desc=PYTHON%20FULL%20STACK%20DEVELOPER&descSize=18&descAlignY=65" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:10140F,45:35452B,100:788B55&height=210&section=header&text=THUSHARA%20VS&fontSize=58&fontColor=F2EBD8&fontAlignY=38&desc=PYTHON%20FULL%20STACK%20DEVELOPER&descSize=18&descAlignY=63" width="100%"/>
 
 <br>
 
-# 👋 Hello, I'm Thushara VS
+### 👋 Hello, I'm Thushara VS
 
-### Python Full Stack Developer
+**Python Full Stack Developer**
 
-`Python` • `Django` • `Django REST Framework` • `React JS`
+`Python` &nbsp; `Django` &nbsp; `Django REST Framework` &nbsp; `React JS`
 
-**Turning Ideas into Scalable Solutions**
+*Turning ideas into functional web applications.*
 
 <br>
 
-<a href="https://thushara-vs-portfolio.netlify.app">
-<img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-788B55?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<a href="https://thushara-vs-portfolio.pages.dev">
+<img src="https://img.shields.io/badge/✦_MY_PORTFOLIO-Visit%20Website-788B55?style=for-the-badge"/>
 </a>
-
 <a href="https://github.com/thusharashaju21-droid">
 <img src="https://img.shields.io/badge/GITHUB-Explore%20Projects-35452B?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
 <a href="https://www.linkedin.com/in/thushara-vs/">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-526B43?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-Let's%20Connect-526B43?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=788B55&height=2&section=header" width="90%"/>
 
 </div>
 
----
+## 🌿 ABOUT ME
 
-## 👩🏻‍💻 ABOUT ME
+I'm **Thushara VS**, a Diploma in Computer Engineering graduate and Python Full Stack Development trainee at Luminar Technolab.
 
-I'm a Python Full Stack Developer currently pursuing Full Stack Development training at Luminar Technolab. I'm passionate about building web applications and solving real-world problems with Python and Django.
+I'm passionate about backend development, REST API creation and building practical web applications using Python and Django.
 
-- 🌿 Developing my skills in Python, Django and Django REST Framework
-- ⚛️ Currently learning React JS
-- 🗄️ Working with MySQL and REST API development
-- 🔐 Practicing authentication, permissions and CRUD operations
-- 🚀 Building practical projects to strengthen my development skills
-- 🎯 Aspiring to grow as a professional Software Developer
+- 🌱 Developing my skills in Python, Django and Django REST Framework.
+- ⚛️ Currently learning React JS.
+- 🗄️ Working with SQL databases and REST API development.
+- 🔐 Practicing authentication, permissions and CRUD operations.
+- 🚀 Building practical projects to improve my development skills.
+- 🎯 Aspiring to grow as a Python Full Stack Developer.
 
 ---
 
 ## 🛠️ TECHNOLOGY STACK
 
+<div align="center">
+
 ### 💻 Programming Languages
 
-<p>
 <img src="https://img.shields.io/badge/Python-788B55?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-A5A66A?style=for-the-badge&logo=javascript&logoColor=black"/>
-</p>
 
 ### 🎨 Frontend Development
 
-<p>
 <img src="https://img.shields.io/badge/HTML5-526B43?style=for-the-badge&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS3-788B55?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/ReactJS-Learning-35452B?style=for-the-badge&logo=react&logoColor=white"/>
-</p>
+<img src="https://img.shields.io/badge/Bootstrap-35452B?style=for-the-badge&logo=bootstrap&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind%20CSS-526B43?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+<img src="https://img.shields.io/badge/React%20JS-Learning-35452B?style=for-the-badge&logo=react&logoColor=white"/>
 
 ### ⚙️ Backend Development
 
-<p>
 <img src="https://img.shields.io/badge/Django-35452B?style=for-the-badge&logo=django&logoColor=white"/>
 <img src="https://img.shields.io/badge/Django%20REST%20Framework-526B43?style=for-the-badge&logo=django&logoColor=white"/>
-</p>
+<img src="https://img.shields.io/badge/REST%20API-788B55?style=for-the-badge"/>
 
 ### 🗄️ Database
 
-<p>
 <img src="https://img.shields.io/badge/MySQL-788B55?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
+<img src="https://img.shields.io/badge/SQLite-526B43?style=for-the-badge&logo=sqlite&logoColor=white"/>
 
 ### 🔧 Developer Tools
 
-<p>
 <img src="https://img.shields.io/badge/Git-526B43?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-35452B?style=for-the-badge&logo=github&logoColor=white"/>
 <img src="https://img.shields.io/badge/VS%20Code-788B55?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-</p>
+<img src="https://img.shields.io/badge/Postman-C79A35?style=for-the-badge&logo=postman&logoColor=white"/>
+
+</div>
 
 ---
 
 ## 🚀 FEATURED PROJECTS
 
+<div align="center">
+
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🌿 CodePilot
+### 🌿 01. CodePilot
 
 **Student Management & Evaluation API**
 
@@ -105,15 +108,16 @@ A platform designed to manage student assessments, submissions and evaluation wo
 
 `Python` `Django` `DRF` `MySQL`
 
+<br>
+
 <a href="https://github.com/thusharashaju21-droid/Code_Pilot">
 <img src="https://img.shields.io/badge/VIEW%20PROJECT-788B55?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
+<td width="50%" valign="top">
 
-<td width="50%">
-
-### 🟢 Spending Expense
+### 🟢 02. Spending Wise
 
 **Expense Management API**
 
@@ -128,6 +132,8 @@ A REST API for managing personal expenses with authentication and user-specific 
 
 `Python` `Django` `DRF` `MySQL`
 
+<br>
+
 <a href="https://github.com/thusharashaju21-droid/spendingexpenses">
 <img src="https://img.shields.io/badge/VIEW%20PROJECT-526B43?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
@@ -136,41 +142,48 @@ A REST API for managing personal expenses with authentication and user-specific 
 </tr>
 </table>
 
+</div>
+
 ---
 
 ## 💼 EXPERIENCE
 
-### Python Full Stack Developer Trainee
-**Luminar Technolab | June 2026 – Present**
-
-- Learning Python Full Stack Development
-- Working with Django and Django REST Framework
-- Currently learning React JS
-- Developing practical projects
-
 ### Python Full Stack Developer Intern
-**Grapesgenix Technical Solutions Pvt. Ltd. | May 2025 – June 2025**
+**Grapesgenix Technical Solutions Pvt. Ltd.**
 
-- Developed an Online Assignment Submission System
-- Worked with Python and Django
-- Used HTML, CSS and JavaScript
-- Worked on backend development and database operations
+`May 2025 – June 2025`
+
+- Worked on an Online Assignment Submission System.
+- Developed backend functionalities using Python and Django.
+- Worked with HTML, CSS and JavaScript.
+- Gained experience in database operations and web application development.
 
 ### Web Developer Intern
-**Star Innovations | May 2024 – June 2024**
+**Star Innovations**
 
-- Developed basic webpages
-- Worked with HTML and CSS
+`May 2024 – June 2024`
+
+- Developed basic web pages.
+- Worked with HTML and CSS.
+- Practiced frontend development fundamentals.
 
 ---
 
-## 🎓 EDUCATION
+## 🎓 EDUCATION & TRAINING
 
-**Diploma in Computer Engineering**
+### Diploma in Computer Engineering
 
-📍 Nirmala Institute of Technology, Chalakudy
+**Nirmala Institute of Technology, Chalakudy**
 
-📅 2023 – 2026
+`2023 – 2026` &nbsp; | &nbsp; Grade: 7.5
+
+### Python Full Stack Development
+
+**Luminar Technolab**
+
+`June 2026 – Present`
+
+Coursework includes Python, Django, Django REST Framework, React JS, HTML, CSS, JavaScript and SQL.
 
 ---
 
@@ -183,12 +196,11 @@ A REST API for managing personal expenses with authentication and user-specific 
 <br><br>
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=thusharashaju21-droid&theme=github_dark" width="49%"/>
-
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=thusharashaju21-droid&theme=github_dark" width="49%"/>
 
 <br><br>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=thusharashaju21-droid&theme=dark&background=10140F&ring=788B55&fire=A5A66A&currStreakLabel=BBC99A" width="100%"/>
+<img src="https://streak-stats.demolab.com/?user=thusharashaju21-droid&theme=dark&background=10140F&ring=788B55&fire=A5A66A&currStreakLabel=BBC99A&hide_border=true" width="85%"/>
 
 </div>
 
@@ -206,19 +218,15 @@ A REST API for managing personal expenses with authentication and user-specific 
 <img src="https://img.shields.io/badge/EMAIL-Contact-788B55?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://thushara-vs-portfolio.netlify.app">
-<img src="https://img.shields.io/badge/PORTFOLIO-Visit-35452B?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
 <a href="https://github.com/thusharashaju21-droid">
-<img src="https://img.shields.io/badge/GITHUB-Follow-526B43?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-Follow-35452B?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-</div>
+<a href="https://thushara-vs-portfolio.pages.dev">
+<img src="https://img.shields.io/badge/PORTFOLIO-Explore-526B43?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 
----
-
-<div align="center">
+<br><br>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:10140F,50:35452B,100:788B55&height=110&section=footer&text=LEARN%20%E2%80%A2%20BUILD%20%E2%80%A2%20GROW&fontSize=25&fontColor=F2EBD8" width="100%"/>
 

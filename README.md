@@ -45,8 +45,9 @@ I enjoy building backend applications, creating REST APIs and developing practic
 
 <br>
 
-<img src="https://img.shields.io/badge/FOCUS-Backend%20Development-8B5CF6?style=flat-square"/>
-<img src="https://img.shields.io/badge/LEARNING-React%20JS-06B6D4?style=flat-square"/>
+<img src="https://img.shields.io/badge/SPECIALIZATION-Python%20%26%20Django-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/CURRENTLY%20LEARNING-React%20JS-06B6D4?style=flat-square"/>
+<img src="https://img.shields.io/badge/INTERESTS-REST%20API%20Development-6D4AFF?style=flat-square"/>
 
 </td>
 

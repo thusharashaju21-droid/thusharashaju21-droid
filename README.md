@@ -21,21 +21,54 @@
 
 <table>
 <tr>
-<td width="58%" valign="middle">
+<div align="center">
 
-## Hey there! 👋
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:100A28,50:35176B,100:080B20&height=12" width="100%"/>
 
-I'm **Thushara VS**, a Python Full Stack Developer and Diploma in Computer Engineering graduate.
+<br>
 
-I enjoy creating backend applications, developing REST APIs and turning ideas into functional web experiences.
+<h2>✦ NICE TO MEET YOU ✦</h2>
 
-- 🐍 Python & Django development
-- ⚙️ REST API development
-- 🗄️ Database management
-- ⚛️ Exploring React JS
-- 🚀 Building real-world projects
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=24&duration=3000&pause=1000&color=B68AFF&center=true&vCenter=true&width=600&lines=Hey+There!+I'm+Thushara+VS+%F0%9F%91%8B;Python+Full+Stack+Developer;Passionate+About+Building+Web+Apps" />
+
+<br><br>
+
+<table>
+<tr>
+<td width="60%" valign="middle">
+
+<h3>👩‍💻 A LITTLE ABOUT ME</h3>
+
+I'm **Thushara VS**, a Diploma in Computer Engineering graduate passionate about software development.
+
+I enjoy building backend applications, creating REST APIs and developing practical web solutions using Python and Django.
+
+<br>
+
+<img src="https://img.shields.io/badge/FOCUS-Backend%20Development-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/LEARNING-React%20JS-06B6D4?style=flat-square"/>
 
 </td>
+
+<td width="40%" align="center">
+
+<img src="https://skillicons.dev/icons?i=python,django,react,mysql,js&theme=dark" width="100%"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/BASED%20IN-KERALA%2C%20INDIA-6D4AFF?style=for-the-badge"/>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+`BUILDING` &nbsp; ✦ &nbsp; `LEARNING` &nbsp; ✦ &nbsp; `IMPROVING`
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B20,50:5426A8,100:00C9D8&height=4" width="100%"/>
+
+</div>
 <td width="42%" align="center">
 
 <img src="https://skillicons.dev/icons?i=python,django,js,react,mysql&theme=dark" width="90%"/>

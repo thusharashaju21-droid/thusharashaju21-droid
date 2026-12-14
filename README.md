@@ -1,147 +1,48 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B25,40:24105A,75:5426A8,100:080B25&height=230&section=header&text=THUSHARA%20VS&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=PYTHON%20FULL%20STACK%20DEVELOPER&descSize=19&descAlignY=62" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=280&text=THUSHARA%20VS&fontSize=65&color=0:090A20,40:402080,100:00C9D8&stroke=9B7BFF&fontColor=FFFFFF&animation=fadeIn&desc=PYTHON%20FULL%20STACK%20DEVELOPER&descSize=18&descAlignY=70"/>
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=18&duration=3000&pause=1000&color=B98AFF&center=true&vCenter=true&width=650&lines=Python+Developer;Django+%7C+REST+API+Developer;Building+Modern+Web+Applications;Always+Learning+%26+Building" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=17&pause=1000&color=9D7BFF&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Thushara+VS;Python+%7C+Django+%7C+REST+API;Turning+Ideas+Into+Web+Applications" />
 
 <br><br>
 
 <a href="https://thushara-vs-portfolio.pages.dev">
-<img src="https://img.shields.io/badge/EXPLORE%20PORTFOLIO-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-<a href="https://github.com/thusharashaju21-droid">
-<img src="https://img.shields.io/badge/GITHUB-18142B?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/MY%20PORTFOLIO-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/thushara-vs/">
-<img src="https://img.shields.io/badge/LINKEDIN-087EA4?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LET'S%20CONNECT-06B6D4?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 </div>
 
----
+<br>
 
-<div align="center">
+<table>
+<tr>
+<td width="58%" valign="middle">
 
-## ✦ ABOUT ME ✦
+## Hey there! 👋
 
-</div>
+I'm **Thushara VS**, a Python Full Stack Developer and Diploma in Computer Engineering graduate.
 
-```yaml
-Name: Thushara VS
-Role: Python Full Stack Developer
-Location: Kerala, India
-Education: Diploma in Computer Engineering
+I enjoy creating backend applications, developing REST APIs and turning ideas into functional web experiences.
 
-Currently:
-  - Learning React JS
-  - Developing Django REST APIs
-  - Building Full Stack Projects
-  - Improving Backend Development Skills
+- 🐍 Python & Django development
+- ⚙️ REST API development
+- 🗄️ Database management
+- ⚛️ Exploring React JS
+- 🚀 Building real-world projects
 
-Interests:
-  - Python & Django
-  - API Development
-  - Database Management
-  - Web Application Development
-```
+</td>
+<td width="42%" align="center">
 
----
-
-<div align="center">
-
-## ✦ TECHNOLOGY UNIVERSE ✦
-
-<img src="https://skillicons.dev/icons?i=python,django,js,html,css,bootstrap,tailwind,react,mysql,sqlite,git,github,vscode,postman&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,django,js,react,mysql&theme=dark" width="90%"/>
 
 <br><br>
 
-<img src="https://img.shields.io/badge/PYTHON-Backend%20Development-8B5CF6?style=flat-square"/>
-<img src="https://img.shields.io/badge/DJANGO-REST%20APIs-6D4AFF?style=flat-square"/>
-<img src="https://img.shields.io/badge/REACT-JS%20Learning-00C9D8?style=flat-square"/>
-<img src="https://img.shields.io/badge/SQL-Database-8B5CF6?style=flat-square"/>
-
-</div>
-
----
-
-<div align="center">
-
-## ✦ FEATURED PROJECTS ✦
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 01. CodePilot
-
-**Student Management & Evaluation API**
-
-A backend platform for managing student assessments and submissions.
-
-- JWT Authentication
-- Student & Admin Roles
-- Assessment Management
-- Role-based Permissions
-
-**Stack:** Python · Django REST Framework · MySQL
-
-<a href="https://github.com/thusharashaju21-droid/Code_Pilot">VIEW PROJECT ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 02. Spending Wise
-
-**Expense Management API**
-
-A REST API for personal expense management.
-
-- User Authentication
-- Expense CRUD Operations
-- User-specific Data
-- Database Operations
-
-**Stack:** Python · Django REST Framework
-
-<a href="https://github.com/thusharashaju21-droid/spendingexpenses">VIEW PROJECT ↗</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 03. Learning LMS
-
-**Learning Management System**
-
-A learning platform backend with trainer and student roles.
-
-- Course Management
-- Module & Lesson Management
-- Student Enrollment
-- Authentication & Permissions
-
-**Stack:** Python · Django · DRF
-
-<a href="https://github.com/thusharashaju21-droid/learning_lms">VIEW PROJECT ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 04. More Projects
-
-- MealMate
-- Care Connect
-- Online Assignment Submission System
-
-More projects and development updates are available on my GitHub profile.
-
-<a href="https://github.com/thusharashaju21-droid?tab=repositories">EXPLORE REPOSITORIES ↗</a>
+<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20OPPORTUNITIES-8B5CF6?style=for-the-badge"/>
 
 </td>
 </tr>
@@ -151,24 +52,46 @@ More projects and development updates are available on my GitHub profile.
 
 <div align="center">
 
-## ✦ LANGUAGES & ACTIVITY ✦
+## WHAT I WORK WITH
 
-<table>
-<tr>
-<td width="50%">
+<br>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thusharashaju21-droid&layout=compact&theme=midnight-purple&hide_border=true&bg_color=090B1A&title_color=B98AFF&text_color=E6E6FA" width="100%"/>
+<img src="https://skillicons.dev/icons?i=python,django,html,css,js,bootstrap,tailwind,react,mysql,sqlite,git,github,vscode,postman&theme=dark&perline=7"/>
 
-</td>
-<td width="50%">
+<br><br>
 
-<img src="https://github-readme-stats.vercel.app/api?username=thusharashaju21-droid&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=090B1A&title_color=B98AFF&icon_color=00D9FF&text_color=E6E6FA" width="100%"/>
+<img src="https://img.shields.io/badge/Django%20REST%20Framework-Backend-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/badge/REST%20APIs-Development-06B6D4?style=flat-square"/>
+<img src="https://img.shields.io/badge/React%20JS-Learning-8B5CF6?style=flat-square"/>
 
-</td>
-</tr>
-</table>
+</div>
 
-<img src="https://streak-stats.demolab.com/?user=thusharashaju21-droid&theme=midnight-purple&hide_border=true&background=090B1A&ring=B98AFF&fire=00D9FF&currStreakLabel=B98AFF" width="85%"/>
+---
+
+## SELECTED WORKS
+
+<div align="center">
+
+<a href="https://github.com/thusharashaju21-droid/learning_lms">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=thusharashaju21-droid&repo=learning_lms&theme=midnight-purple&hide_border=true&bg_color=0D1020" width="49%"/>
+</a>
+<a href="https://github.com/thusharashaju21-droid/Code_Pilot">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=thusharashaju21-droid&repo=Code_Pilot&theme=midnight-purple&hide_border=true&bg_color=0D1020" width="49%"/>
+</a>
+
+<a href="https://github.com/thusharashaju21-droid/spendingexpenses">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=thusharashaju21-droid&repo=spendingexpenses&theme=midnight-purple&hide_border=true&bg_color=0D1020" width="49%"/>
+</a>
+
+</div>
+
+<div align="center">
+
+<br>
+
+**ALSO BUILT**
+
+`MealMate` &nbsp; ✦ &nbsp; `Care Connect` &nbsp; ✦ &nbsp; `Online Assignment Submission System`
 
 </div>
 
@@ -176,49 +99,78 @@ More projects and development updates are available on my GitHub profile.
 
 <div align="center">
 
-## ✦ EXPERIENCE & EDUCATION ✦
+## MY GITHUB IN MOTION
+
+<br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=thusharashaju21-droid&bg_color=0D1020&color=B99AFF&line=8B5CF6&point=00D9FF&area=true&hide_border=true&custom_title=Contribution%20Journey" width="100%"/>
+
+<br>
+
+<img src="https://github-readme-stats.vercel.app/api?username=thusharashaju21-droid&show_icons=true&hide_border=true&bg_color=0D1020&title_color=B99AFF&icon_color=00D9FF&text_color=E6E6FA" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thusharashaju21-droid&layout=compact&hide_border=true&bg_color=0D1020&title_color=B99AFF&text_color=E6E6FA" width="49%"/>
 
 </div>
 
-**Python Full Stack Developer Intern**  
-Grapesgenix Technical Solutions Pvt. Ltd.  
-`May 2025 – June 2025`
+---
 
-**Web Developer Intern**  
-Star Innovations  
-`May 2024 – June 2024`
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Diploma in Computer Engineering**  
+## EXPERIENCE
+
+**Grapesgenix Technical Solutions Pvt. Ltd.**
+
+Python Full Stack Developer Intern  
+`May – June 2025`
+
+**Star Innovations**
+
+Web Developer Intern  
+`May – June 2024`
+
+</td>
+<td width="50%" valign="top">
+
+## EDUCATION
+
+**Diploma in Computer Engineering**
+
 Nirmala Institute of Technology, Chalakudy  
 `2023 – 2026`
 
-**Python Full Stack Development**  
+**Python Full Stack Development**
+
 Luminar Technolab  
 `June 2026 – Present`
+
+</td>
+</tr>
+</table>
 
 ---
 
 <div align="center">
 
-## ✦ LET'S CONNECT ✦
+## LET'S BUILD SOMETHING TOGETHER
 
-<a href="https://www.linkedin.com/in/thushara-vs/">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<br>
+
 <a href="mailto:thusharashaju21@gmail.com">
-<img src="https://img.shields.io/badge/GMAIL-Contact-6D4AFF?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/EMAIL-MESSAGE%20ME-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/thushara-vs/">
+<img src="https://img.shields.io/badge/LINKEDIN-FOLLOW-06B6D4?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://github.com/thusharashaju21-droid">
-<img src="https://img.shields.io/badge/GITHUB-Follow-18142B?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://thushara-vs-portfolio.pages.dev">
-<img src="https://img.shields.io/badge/PORTFOLIO-Explore-00AFC1?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-EXPLORE-252044?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B25,50:5426A8,100:00BFD8&height=160&section=footer&text=LEARN%20%E2%80%A2%20BUILD%20%E2%80%A2%20CREATE&fontSize=25&fontColor=FFFFFF&fontAlignY=65" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=170&color=0:090A20,50:48228D,100:00C9D8&section=footer&text=CREATE.%20CODE.%20REPEAT.&fontSize=28&fontColor=FFFFFF&fontAlignY=65"/>
 
-**Thanks for visiting my GitHub profile!**
+**Thanks for stopping by! ✨**
 
 </div>

@@ -112,42 +112,113 @@ I enjoy creating backend applications, developing REST APIs and turning ideas in
 
 </div>
 
----
+<div align="center">
+
+## ✦ MY JOURNEY ✦
+
+<sub>EXPERIENCE · EDUCATION · GROWTH</sub>
+
+<br>
+
+<img src="https://img.shields.io/badge/PROFESSIONAL%20EXPERIENCE-8B5CF6?style=for-the-badge&labelColor=17132D"/>
+ 
+</div>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-## EXPERIENCE
+<div align="center">
+
+### 💼 EXPERIENCE
+
+</div>
+
+<br>
+
+**01 — Python Full Stack Developer Intern**
+
+<img src="https://img.shields.io/badge/MAY%202025%20%E2%80%94%20JUNE%202025-8B5CF6?style=flat-square"/>
 
 **Grapesgenix Technical Solutions Pvt. Ltd.**
 
-Python Full Stack Developer Intern  
-`May – June 2025`
+Worked on an Online Assignment Submission System.
+
+- Backend development using Python & Django.
+- HTML, CSS and JavaScript.
+- Database operations.
+- Web application functionality.
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,100:00C9D8&height=2" width="100%"/>
+
+<br>
+
+**02 — Web Developer Intern**
+
+<img src="https://img.shields.io/badge/MAY%202024%20%E2%80%94%20JUNE%202024-06B6D4?style=flat-square"/>
 
 **Star Innovations**
 
-Web Developer Intern  
-`May – June 2024`
+- Practiced HTML and CSS.
+- Developed basic web pages.
+- Learned frontend development fundamentals.
 
 </td>
+
 <td width="50%" valign="top">
 
-## EDUCATION
+<div align="center">
 
-**Diploma in Computer Engineering**
+### 🎓 EDUCATION
 
-Nirmala Institute of Technology, Chalakudy  
-`2023 – 2026`
+</div>
 
-**Python Full Stack Development**
+<br>
 
-Luminar Technolab  
-`June 2026 – Present`
+**01 — Diploma in Computer Engineering**
+
+<img src="https://img.shields.io/badge/2023%20%E2%80%94%202026-8B5CF6?style=flat-square"/>
+
+**Nirmala Institute of Technology, Chalakudy**
+
+- Computer Engineering
+- Grade: 7.5
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,100:00C9D8&height=2" width="100%"/>
+
+<br>
+
+**02 — Python Full Stack Development**
+
+<img src="https://img.shields.io/badge/JUNE%202026%20%E2%80%94%20PRESENT-06B6D4?style=flat-square"/>
+
+**Luminar Technolab**
+
+- Python & Django
+- Django REST Framework
+- React JS
+- HTML, CSS & JavaScript
+- SQL & Database Management
+
+<br>
+
+<img src="https://img.shields.io/badge/CURRENTLY%20LEARNING-REACT%20JS-8B5CF6?style=flat-square"/>
 
 </td>
 </tr>
 </table>
+
+<div align="center">
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:17132D,50:512A9B,100:06B6D4&height=65&section=footer&text=EVERY%20STEP%20BUILDS%20THE%20FUTURE&fontSize=17&fontColor=FFFFFF" width="100%"/>
+
+</div>
 
 ---
 
